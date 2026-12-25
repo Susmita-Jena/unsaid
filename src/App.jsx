@@ -54,7 +54,7 @@ export default function App() {
       <div className="divider"><i />✦<i /></div>
       <Composer onReleased={onReleased} />
       <section className="wall" id="wall">
-        <div className="gar">{Array.from({ length: 10 }, (_, i) => <span key={i} />)}</div>
+        <div className="gar">{Array.from({ length: 22 }, (_, i) => <span key={i} />)}</div>
         <div className="wi">
           <div className="eyebrow c"><span className="ln" />the wall<span className="ln" /></div>
           <h2>The wall of <em>unsaid</em></h2>
