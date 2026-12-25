@@ -34,7 +34,10 @@ Create a `.env` file using `.env.example` and fill in your Supabase project URL 
 
 ## Supabase setup
 
-Before the wall can save and load notes, configure the Supabase notes table, row-level security policies, and the `heart_note` and `report_note` RPC functions. Then run [`supabase/hardening.sql`](./supabase/hardening.sql) in the Supabase SQL Editor to add server-side checks and a site-wide submission throttle.
+Before the wall can save and load notes, open the Supabase SQL Editor and run these scripts in order:
+
+1. [`supabase/setup.sql`](./supabase/setup.sql) creates the notes table, row-level security policies, and the `heart_note` and `report_note` RPC functions.
+2. [`supabase/hardening.sql`](./supabase/hardening.sql) adds server-side checks and a site-wide submission throttle.
 
 ## Deploy to Netlify
 
